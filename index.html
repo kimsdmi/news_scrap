@@ -61,6 +61,7 @@
         </div>
       </div>
     </div>
+    <a class="more-cue" href="#listHead"><span>전체 기사 <b id="cueN"></b>건 아래에서 보기</span><i aria-hidden="true">↓</i></a>
   </section>
 
 
@@ -126,5 +127,6 @@
 
 <script src="data/articles.js"></script>
 <script src="assets/app.js"></script>
+<script>(function(){var n=(window.SCRAP_DATA&&window.SCRAP_DATA.articles||[]).length;var e=document.getElementById('cueN');if(e)e.textContent=n;})();</script>
 </body>
 </html>
