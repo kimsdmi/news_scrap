@@ -370,9 +370,9 @@ mark.hlp { background: linear-gradient(transparent 38%, #fde56a 38%, #fde56a 92%
 .fsubs .chip:first-child { font-weight: 700; }
 
 /* 처음 온 사람이 아래에 전체 기사 목록이 있는 줄 알게 하는 안내 (2026-12-03 담당자 확정) */
-.more-cue { display: flex; flex-direction: column; align-items: center; gap: 6px; width: max-content; margin: 56px auto 0; color: #444; font-size: 15px; font-weight: 600; text-decoration: none; }
+.more-cue { display: flex; flex-direction: column; align-items: center; gap: 10px; width: max-content; margin: 24px auto 0; color: #333; font-size: 19px; font-weight: 700; text-decoration: none; }
 .more-cue b { color: var(--brand); }
-.more-cue i { font-style: normal; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--brand); font-size: 18px; box-shadow: 0 4px 14px rgba(110,112,118,.18); animation: cueBob 1.8s ease-in-out infinite; }
+.more-cue i { font-style: normal; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #fff; color: var(--brand); font-size: 22px; box-shadow: 0 4px 14px rgba(110,112,118,.18); animation: cueBob 1.8s ease-in-out infinite; }
 .more-cue:hover i { background: var(--brand); color: #fff; }
 @keyframes cueBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .more-cue i { animation: none; } }
