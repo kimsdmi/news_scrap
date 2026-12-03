@@ -77,7 +77,7 @@ a { color: inherit; }
 
 
 /* ── 넘겨보기 띠 ──────────────────── */
-.picks { padding: 96px 0 72px; }
+.picks { padding: 48px 0 72px; }
 .picks-in { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; }
 /* 첫 화면 연회색 바탕 + Weekly Pick 입체 상자 (2026-12-03 담당자 시안).
    상자 안쪽 여백만큼 상자를 바깥으로 넓혀, 넓은 화면에서 카드 크기·글자 정렬은 예전과 같다. */
@@ -345,7 +345,7 @@ mark.hlp { background: linear-gradient(transparent 38%, #fde56a 38%, #fde56a 92%
   .hero h1 br, .hero-sub br { display: none; }
   .hero-sub { font-size: 15px; }
   .search button { padding: 11px 16px; }
-  .picks { padding-top: 64px; }
+  .picks { padding-top: 36px; }
   .pick-nav { display: none; }
   .pick-row { grid-auto-columns: 72%; gap: 12px; }
   .ptab { font-size: 13.5px; padding-right: 14px; }
@@ -370,7 +370,7 @@ mark.hlp { background: linear-gradient(transparent 38%, #fde56a 38%, #fde56a 92%
 .fsubs .chip:first-child { font-weight: 700; }
 
 /* 처음 온 사람이 아래에 전체 기사 목록이 있는 줄 알게 하는 안내 (2026-12-03 담당자 확정) */
-.more-cue { display: flex; flex-direction: column; align-items: center; gap: 10px; width: max-content; margin: 24px auto 0; color: #333; font-size: 19px; font-weight: 700; text-decoration: none; }
+.more-cue { display: flex; flex-direction: column; align-items: center; gap: 10px; width: max-content; margin: 40px auto 0; color: #333; font-size: 19px; font-weight: 700; text-decoration: none; }
 .more-cue b { color: var(--brand); }
 .more-cue i { font-style: normal; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #fff; color: var(--brand); font-size: 22px; box-shadow: 0 4px 14px rgba(110,112,118,.18); animation: cueBob 1.8s ease-in-out infinite; }
 .more-cue:hover i { background: var(--brand); color: #fff; }
