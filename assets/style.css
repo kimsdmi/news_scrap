@@ -377,3 +377,4 @@ mark.hlp { background: linear-gradient(transparent 38%, #fde56a 38%, #fde56a 92%
 @keyframes cueBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .more-cue i { animation: none; } }
 html { scroll-behavior: smooth; }
+#listHead { scroll-margin-top: 110px; } /* 안내 버튼으로 내려올 때 위에 붙은 머리말에 제목이 가리지 않게 */
