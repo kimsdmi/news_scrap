@@ -30,9 +30,17 @@
     try {
       var raw = window.localStorage.getItem(STORE_KEY);
       var v = raw ? JSON.parse(raw) : null;
-      if (v && Array.isArray(v.folders)) { v.folders.forEach(function (f) { f.notes = f.notes || {}; }); return v; }
+      if (v && Array.isArray(v.folders)) { v.folders.forEach(fixOldIds); return v; }
     } catch (e) { /* 저장소를 못 쓰면 이번 방문 동안만 기억한다 */ }
     return { folders: [] };
+  }
+  // 2026-12-30까지는 기사 번호가 순번이라 기사가 빠지면 밀렸다. 옛 번호로 담은 폴더·메모를
+  // 그때의 번호표(assets/old_ids.js)로 원래 기사에 다시 잇는다. 새 번호(기사 주소로 만든 것)는 그대로 둔다.
+  function fixOldIds(f) {
+    var old = window.SCRAP_OLD_IDS || {}, notes = f.notes || {}, items = [];
+    f.items.forEach(function (id) { id = old[id] || id; if (items.indexOf(id) < 0) items.push(id); });
+    f.items = items; f.notes = {};
+    Object.keys(notes).forEach(function (id) { f.notes[old[id] || id] = notes[id]; });
   }
   function saveBooks() {
     try { window.localStorage.setItem(STORE_KEY, JSON.stringify(books)); } catch (e) { /* 무시 */ }
